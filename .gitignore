@@ -1,0 +1,14 @@
+# Virtual Environment
+.venv/
+venv/
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# Local data files
+data/paris_weather.csv
+data/weather_chart.png
+
+# Mac system files
+.DS_Store
